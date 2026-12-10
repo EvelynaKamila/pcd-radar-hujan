@@ -1,0 +1,7 @@
+arm_pyart
+numpy
+scipy
+matplotlib
+opencv-python
+# Opsional, untuk garis pantai pada peta (kalau gagal install, hapus baris ini, skrip tetap jalan):
+cartopy

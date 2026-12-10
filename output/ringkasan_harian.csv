@@ -1,0 +1,35 @@
+﻿wilayah,provinsi,tipe,status,dbz_maks,waktu_dbz_maks,mulai_sedang,puncak_sedang,selesai_sedang,jumlah_citra_sedang,luas_sedang_maks_km2,episode_sedang,mulai_lebat,puncak_lebat,selesai_lebat,jumlah_citra_lebat,luas_lebat_maks_km2,persen_wilayah_lebat_maks,episode_lebat,mulai_ekstrem,puncak_ekstrem,selesai_ekstrem,jumlah_citra_ekstrem,luas_ekstrem_maks_km2,episode_ekstrem,ekstrem_sesaat,jarak_radar_km,luas_wilayah_km2,tercakup_persen,catatan
+Kab. Bojonegoro,JawaTimur,Kabupaten,Lebat,57.0,16:02,15:32,16:20,18:02,21,454.9,15:32-17:26; 17:56-18:02,16:32,16:50,16:56,5,22.9,1.0,16:32-16:56,,,,0,,,16:02,110,2310,100,"ada echo >=55 dBZ sesaat, belum terkonfirmasi ekstrem"
+Kab. Ngawi,JawaTimur,Kabupaten,Lebat,55.8,14:32,14:08,14:32,16:56,16,70.5,14:08-15:02; 16:26-16:56,14:14,14:38,15:02,8,22.9,1.6,14:14-15:02,,,,0,,,14:20; 14:32; 14:50,160,1392,100,"ada echo >=55 dBZ sesaat, belum terkonfirmasi ekstrem; jauh dari radar (~160 km), intensitas bisa terbaca lebih rendah"
+Kab. Probolinggo,JawaTimur,Kabupaten,Lebat,56.8,14:32,14:02,14:50,17:14,26,302.9,14:02-16:26; 17:14,14:02,14:20,14:56,10,17.6,1.0,14:02-14:56,,,,0,,,14:32,81,1725,100,"ada echo >=55 dBZ sesaat, belum terkonfirmasi ekstrem"
+Kab. Blora,JawaTengah,Kabupaten,Lebat,54.0,18:02,16:38,17:38,18:02,15,238.2,16:38-18:02,17:44,17:44,17:50,2,16.3,0.8,17:44-17:50,,,,0,,,,159,1949,100,"jauh dari radar (~159 km), intensitas bisa terbaca lebih rendah"
+Kab. Pati,JawaTengah,Kabupaten,Lebat,57.0,15:08,15:02,15:14,18:02,6,45.8,15:02-15:26; 18:02,15:08,15:08,15:14,2,15.4,1.0,15:08-15:14,,,,0,,,15:08,206,1585,100,"ada echo >=55 dBZ sesaat, belum terkonfirmasi ekstrem; jauh dari radar (~206 km), intensitas bisa terbaca lebih rendah"
+Kab. Grobogan,JawaTengah,Kabupaten,Lebat,54.8,15:50,15:20,15:56,18:02,19,177.9,15:20-16:38; 17:26-18:02,15:50,15:56,15:56,2,15.0,0.7,15:50-15:56,,,,0,,,,207,2029,99,"jauh dari radar (~207 km), intensitas bisa terbaca lebih rendah"
+Kab. Karanganyar,JawaTengah,Kabupaten,Lebat,52.5,14:26,14:02,14:20,14:44,8,88.1,14:02-14:44,14:20,14:26,14:32,3,15.0,1.9,14:20-14:32,,,,0,,,,197,803,100,"jauh dari radar (~197 km), intensitas bisa terbaca lebih rendah"
+Kab. Pasuruan,JawaTimur,Kabupaten,Lebat,56.8,14:14,14:02,15:56,17:02,28,134.3,14:02-14:44; 15:08-17:02,15:44,15:44,16:20,5,13.2,0.9,15:44-16:20,,,,0,,,14:14; 15:32; 16:02; 16:08,43,1486,100,"ada echo >=55 dBZ sesaat, belum terkonfirmasi ekstrem"
+Kab. Situbondo,JawaTimur,Kabupaten,Sedang,56.8,14:14,14:02,14:08,14:50,9,236.9,14:02-14:50,,,,0,,,,,,,0,,,14:14,147,1663,100,"ada echo >=55 dBZ sesaat, belum terkonfirmasi ekstrem"
+Kab. Jombang,JawaTimur,Kabupaten,Sedang,52.0,15:38,14:02,15:26,18:02,27,225.9,14:02; 14:20-16:14; 17:20; 17:38-18:02,,,,0,,,,,,,0,,,14:08,62,1120,100,"ada echo >=55 dBZ sesaat, belum terkonfirmasi ekstrem"
+Kab. Kediri,JawaTimur,Kabupaten,Sedang,54.0,14:02,14:02,14:26,15:08,12,150.2,14:02-15:08,,,,0,,,,,,,0,,,,93,1521,100,
+Kab. Lamongan,JawaTimur,Kabupaten,Sedang,54.8,15:50,15:26,15:56,16:44,11,125.5,15:26-16:20; 16:44,,,,0,,,,,,,0,,,,63,1748,100,
+Kab. Jember,JawaTimur,Kabupaten,Sedang,54.2,14:08,14:02,14:20,16:38,25,118.4,14:02-16:38,,,,0,,,,,,,0,,,,136,3314,100,
+Kab. Mojokerto,JawaTimur,Kabupaten,Sedang,56.5,15:20,14:02,14:20,15:20,14,118.0,14:02-15:20,,,,0,,,,,,,0,,,14:08; 14:20; 15:20,41,975,100,"ada echo >=55 dBZ sesaat, belum terkonfirmasi ekstrem"
+Laut,,Laut,Sedang,56.8,14:14,14:02,14:44,17:44,36,101.7,14:02-14:56; 15:14-17:44,,,,0,,,,,,,0,,,14:14,178,,,"ada echo >=55 dBZ sesaat, belum terkonfirmasi ekstrem; jauh dari radar (~178 km), intensitas bisa terbaca lebih rendah"
+Kab. Tuban,JawaTimur,Kabupaten,Sedang,52.5,17:20,16:50,17:44,17:56,12,96.4,16:50-17:56,,,,0,,,,,,,0,,,,110,1978,100,
+Kab. Madiun,JawaTimur,Kabupaten,Sedang,50.8,14:56,14:02,14:50,16:26,17,94.7,14:02; 14:32-15:56; 16:26,,,,0,,,,,,,0,,,,130,1116,100,
+Kab. Nganjuk,JawaTimur,Kabupaten,Sedang,51.8,15:02,14:02,15:44,17:56,22,86.3,14:02-16:14; 17:56,,,,0,,,,,,,0,,,,98,1289,100,
+Kab. Kudus,JawaTengah,Kabupaten,Sedang,51.5,15:08,15:08,15:26,15:44,7,76.2,15:08-15:44,,,,0,,,,,,,0,,,,222,435,100,"jauh dari radar (~222 km), intensitas bisa terbaca lebih rendah"
+Kab. Malang,JawaTimur,Kabupaten,Sedang,53.5,16:26,16:26,16:44,17:02,7,66.0,16:26-17:02,,,,0,,,,,,,0,,,,87,3456,100,
+Kab. Sukoharjo,JawaTengah,Kabupaten,Sedang,47.8,14:08,14:02,14:08,14:20,4,65.6,14:02-14:20,,,,0,,,,,,,0,,,,219,494,100,"jauh dari radar (~219 km), intensitas bisa terbaca lebih rendah"
+Kab. Sragen,JawaTengah,Kabupaten,Sedang,53.0,14:56,14:20,14:32,15:14,10,59.9,14:20-15:14,,,,0,,,,,,,0,,,,200,974,100,"jauh dari radar (~200 km), intensitas bisa terbaca lebih rendah"
+Kab. Sidoarjo,JawaTimur,Kabupaten,Sedang,54.2,15:44,15:32,15:38,16:32,11,59.0,15:32-16:32,,,,0,,,,,,,0,,,16:38,22,721,55,"ada echo >=55 dBZ sesaat, belum terkonfirmasi ekstrem; hanya ~55% wilayah tercakup analisis"
+Kab. Lumajang,JawaTimur,Kabupaten,Sedang,54.8,15:44,15:20,16:50,17:08,16,55.9,15:20-17:08,,,,0,,,,,,,0,,,,93,1812,100,
+Kab. Wonogiri,JawaTengah,Kabupaten,Sedang,44.8,14:02,14:02,14:02,14:02,1,48.0,14:02,,,,0,,,,,,,0,,,,207,1921,100,"jauh dari radar (~207 km), intensitas bisa terbaca lebih rendah; status Sedang terdeteksi hanya di 1 citra"
+Kab. Bondowoso,JawaTimur,Kabupaten,Sedang,51.8,15:02,14:02,14:02,15:32,15,47.6,14:02-15:32,,,,0,,,,,,,0,,,,143,1559,100,
+Kab. Ponorogo,JawaTimur,Kabupaten,Sedang,50.8,14:56,14:02,15:26,16:14,12,47.6,14:02-14:08; 14:44-15:02; 15:20-15:32; 15:56-16:14,,,,0,,,,,,,0,,,,155,1415,100,"jauh dari radar (~155 km), intensitas bisa terbaca lebih rendah"
+Kab. Demak,JawaTengah,Kabupaten,Sedang,49.8,16:02,15:44,16:20,16:26,6,41.4,15:44; 16:02-16:26,,,,0,,,,,,,0,,,,236,1000,46,"jauh dari radar (~236 km), intensitas bisa terbaca lebih rendah; hanya ~46% wilayah tercakup analisis"
+Kab. Rembang,JawaTengah,Kabupaten,Sedang,47.2,18:02,17:44,18:02,18:02,2,39.2,17:44; 18:02,,,,0,,,,,,,0,,,,162,1038,100,"jauh dari radar (~162 km), intensitas bisa terbaca lebih rendah"
+Kab. Magetan,JawaTimur,Kabupaten,Sedang,45.5,14:02,14:02,14:02,14:08,2,28.6,14:02-14:08,,,,0,,,,,,,0,,,,161,701,100,"jauh dari radar (~161 km), intensitas bisa terbaca lebih rendah"
+Kab. Sumenep,JawaTimur,Kabupaten,Sedang,54.5,16:14,14:26,14:38,16:14,6,28.6,14:26-14:50; 16:08-16:14,,,,0,,,,,,,0,,,,129,2082,67,hanya ~67% wilayah tercakup analisis
+Kab. Boyolali,JawaTengah,Kabupaten,Sedang,46.0,14:38,14:38,14:38,14:38,1,25.1,14:38,,,,0,,,,,,,0,,,,231,1088,74,"jauh dari radar (~231 km), intensitas bisa terbaca lebih rendah; status Sedang terdeteksi hanya di 1 citra"
+Kab. Pamekasan,JawaTimur,Kabupaten,Sedang,49.8,14:14,14:14,14:14,14:14,1,22.9,14:14,,,,0,,,,,,,0,,,,87,796,100,status Sedang terdeteksi hanya di 1 citra
+Kota Probolinggo,JawaTimur,Kota,Sedang,53.0,15:02,14:56,14:56,15:14,4,22.0,14:56-15:14,,,,0,,,,,,,0,,,,64,54,100,

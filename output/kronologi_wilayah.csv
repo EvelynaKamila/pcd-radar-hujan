@@ -1,0 +1,1395 @@
+﻿waktu,waktu_iso,wilayah,provinsi,status,dbz_maks,luas_sedang_km2,luas_lebat_km2,luas_ekstrem_km2
+14:02,2026-03-30T14:02:22+07:00,Kab. Karanganyar,JawaTengah,Sedang,44.0,84.5,0.0,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Karanganyar,JawaTengah,Sedang,42.5,40.1,0.0,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Karanganyar,JawaTengah,Sedang,46.2,76.6,0.0,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Karanganyar,JawaTengah,Lebat,49.5,88.1,11.9,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Karanganyar,JawaTengah,Lebat,52.5,82.3,15.0,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Karanganyar,JawaTengah,Lebat,47.0,79.3,10.1,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Karanganyar,JawaTengah,Sedang,45.2,54.6,1.3,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Karanganyar,JawaTengah,Sedang,43.5,41.0,0.0,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,37.0,1.8,0.0,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,33.0,0.0,0.0,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,26.0,0.0,0.0,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,17.5,0.0,0.0,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,18.8,0.0,0.0,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,17.0,0.0,0.0,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,19.5,0.0,0.0,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,21.0,0.0,0.0,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,20.2,0.0,0.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,19.8,0.0,0.0,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,19.8,0.0,0.0,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,19.2,0.0,0.0,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,21.8,0.0,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,21.2,0.0,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,19.8,0.0,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,18.5,0.0,0.0,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,18.8,0.0,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,17.2,0.0,0.0,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,33.2,0.0,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,29.5,0.0,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,29.0,0.0,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,28.2,0.0,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,20.5,0.0,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,24.5,0.0,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,34.5,0.0,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,31.2,0.0,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,30.8,0.0,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,24.2,0.0,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Karanganyar,JawaTengah,Ringan/tidak ada,24.2,0.0,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Pasuruan,JawaTimur,Sedang,49.2,27.7,0.9,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Pasuruan,JawaTimur,Sedang,52.0,40.1,1.3,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Pasuruan,JawaTimur,Sedang,56.8,54.6,4.0,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Pasuruan,JawaTimur,Sedang,54.0,52.4,6.2,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Pasuruan,JawaTimur,Sedang,53.5,49.8,3.5,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Pasuruan,JawaTimur,Sedang,50.0,39.2,4.4,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Pasuruan,JawaTimur,Sedang,50.8,31.7,0.9,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Pasuruan,JawaTimur,Sedang,51.8,24.7,0.4,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Pasuruan,JawaTimur,Ringan/tidak ada,49.2,19.8,0.4,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Pasuruan,JawaTimur,Ringan/tidak ada,48.0,16.7,0.9,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Pasuruan,JawaTimur,Ringan/tidak ada,54.5,16.3,0.9,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Pasuruan,JawaTimur,Sedang,50.5,26.0,1.8,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Pasuruan,JawaTimur,Sedang,51.8,24.2,3.1,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Pasuruan,JawaTimur,Sedang,49.8,22.5,4.0,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Pasuruan,JawaTimur,Sedang,52.5,31.7,5.3,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Pasuruan,JawaTimur,Sedang,56.5,44.0,4.4,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Pasuruan,JawaTimur,Sedang,53.0,63.0,7.9,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Pasuruan,JawaTimur,Lebat,54.8,97.8,13.2,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Pasuruan,JawaTimur,Sedang,54.0,111.8,8.8,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Pasuruan,JawaTimur,Lebat,51.5,134.3,13.2,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Pasuruan,JawaTimur,Lebat,55.8,115.8,13.2,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Pasuruan,JawaTimur,Sedang,55.0,116.2,7.9,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Pasuruan,JawaTimur,Lebat,51.5,107.4,10.6,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Pasuruan,JawaTimur,Lebat,53.5,109.6,11.9,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Pasuruan,JawaTimur,Sedang,50.8,111.0,9.2,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Pasuruan,JawaTimur,Sedang,52.5,109.6,5.3,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Pasuruan,JawaTimur,Sedang,53.0,101.3,3.1,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Pasuruan,JawaTimur,Sedang,44.8,76.2,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Pasuruan,JawaTimur,Sedang,47.0,49.8,0.4,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Pasuruan,JawaTimur,Sedang,45.5,31.7,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Pasuruan,JawaTimur,Sedang,44.2,25.5,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Pasuruan,JawaTimur,Ringan/tidak ada,39.5,2.2,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Pasuruan,JawaTimur,Ringan/tidak ada,39.8,4.8,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Pasuruan,JawaTimur,Ringan/tidak ada,34.2,0.0,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Pasuruan,JawaTimur,Ringan/tidak ada,30.8,0.0,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Pasuruan,JawaTimur,Ringan/tidak ada,33.8,0.0,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Pasuruan,JawaTimur,Ringan/tidak ada,30.5,0.0,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Pasuruan,JawaTimur,Ringan/tidak ada,33.2,0.0,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Pasuruan,JawaTimur,Ringan/tidak ada,32.2,0.0,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Pasuruan,JawaTimur,Ringan/tidak ada,34.2,0.0,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Pasuruan,JawaTimur,Ringan/tidak ada,29.8,0.0,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Probolinggo,JawaTimur,Lebat,54.5,135.6,13.2,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Probolinggo,JawaTimur,Lebat,53.5,161.2,12.3,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Probolinggo,JawaTimur,Lebat,52.0,182.7,13.7,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Probolinggo,JawaTimur,Lebat,52.2,217.5,17.6,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Probolinggo,JawaTimur,Lebat,49.0,239.5,14.5,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Probolinggo,JawaTimur,Lebat,56.8,268.2,11.9,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Probolinggo,JawaTimur,Lebat,52.5,291.9,10.1,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Probolinggo,JawaTimur,Lebat,53.2,286.2,12.3,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Probolinggo,JawaTimur,Lebat,54.2,302.9,11.9,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Probolinggo,JawaTimur,Lebat,53.5,281.8,11.0,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Probolinggo,JawaTimur,Sedang,54.0,263.8,7.9,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Probolinggo,JawaTimur,Sedang,54.5,256.7,7.5,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Probolinggo,JawaTimur,Sedang,51.5,208.3,5.3,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Probolinggo,JawaTimur,Sedang,54.8,157.2,2.6,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Probolinggo,JawaTimur,Sedang,49.5,108.3,0.4,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Probolinggo,JawaTimur,Sedang,45.8,62.5,0.9,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Probolinggo,JawaTimur,Sedang,42.5,48.4,0.0,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Probolinggo,JawaTimur,Sedang,44.8,29.5,0.0,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Probolinggo,JawaTimur,Sedang,46.8,37.0,0.4,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Probolinggo,JawaTimur,Sedang,48.0,61.2,0.4,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Probolinggo,JawaTimur,Sedang,47.8,75.7,1.8,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Probolinggo,JawaTimur,Sedang,46.0,64.7,2.2,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Probolinggo,JawaTimur,Sedang,43.5,59.9,0.0,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Probolinggo,JawaTimur,Sedang,43.5,41.4,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Probolinggo,JawaTimur,Sedang,45.2,31.7,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Probolinggo,JawaTimur,Ringan/tidak ada,42.5,16.7,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Probolinggo,JawaTimur,Ringan/tidak ada,45.8,10.1,0.9,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Probolinggo,JawaTimur,Ringan/tidak ada,39.8,5.7,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Probolinggo,JawaTimur,Ringan/tidak ada,45.8,6.6,0.4,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Probolinggo,JawaTimur,Ringan/tidak ada,44.2,6.6,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Probolinggo,JawaTimur,Ringan/tidak ada,43.2,9.2,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Probolinggo,JawaTimur,Ringan/tidak ada,44.2,13.2,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Probolinggo,JawaTimur,Sedang,42.2,23.3,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Probolinggo,JawaTimur,Ringan/tidak ada,44.5,17.6,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Probolinggo,JawaTimur,Ringan/tidak ada,40.8,14.5,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Probolinggo,JawaTimur,Ringan/tidak ada,42.0,7.0,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Probolinggo,JawaTimur,Ringan/tidak ada,42.0,2.2,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Probolinggo,JawaTimur,Ringan/tidak ada,38.5,3.5,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Probolinggo,JawaTimur,Ringan/tidak ada,37.2,2.6,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Probolinggo,JawaTimur,Ringan/tidak ada,45.8,3.5,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Probolinggo,JawaTimur,Ringan/tidak ada,38.5,0.9,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Ngawi,JawaTimur,Ringan/tidak ada,46.2,13.7,4.4,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Ngawi,JawaTimur,Sedang,46.2,40.1,6.6,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Ngawi,JawaTimur,Lebat,51.8,56.4,10.1,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Ngawi,JawaTimur,Lebat,55.0,54.6,19.8,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Ngawi,JawaTimur,Lebat,51.8,68.3,10.6,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Ngawi,JawaTimur,Lebat,55.8,70.5,18.5,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Ngawi,JawaTimur,Lebat,54.0,64.3,22.9,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Ngawi,JawaTimur,Lebat,50.0,52.8,14.1,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Ngawi,JawaTimur,Sedang,55.5,53.7,7.5,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Ngawi,JawaTimur,Lebat,53.0,36.1,14.1,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Ngawi,JawaTimur,Lebat,50.8,16.7,11.9,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Ngawi,JawaTimur,Ringan/tidak ada,44.0,2.6,0.0,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Ngawi,JawaTimur,Ringan/tidak ada,39.2,1.8,0.0,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Ngawi,JawaTimur,Ringan/tidak ada,29.8,0.0,0.0,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Ngawi,JawaTimur,Ringan/tidak ada,28.5,0.0,0.0,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Ngawi,JawaTimur,Ringan/tidak ada,25.8,0.0,0.0,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Ngawi,JawaTimur,Ringan/tidak ada,31.2,0.0,0.0,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Ngawi,JawaTimur,Ringan/tidak ada,35.2,1.3,0.0,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Ngawi,JawaTimur,Ringan/tidak ada,38.8,1.8,0.0,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Ngawi,JawaTimur,Ringan/tidak ada,35.8,0.4,0.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Ngawi,JawaTimur,Ringan/tidak ada,38.5,0.9,0.0,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Ngawi,JawaTimur,Ringan/tidak ada,41.0,9.2,0.0,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Ngawi,JawaTimur,Ringan/tidak ada,41.0,18.9,0.0,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Ngawi,JawaTimur,Ringan/tidak ada,43.2,19.8,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Ngawi,JawaTimur,Sedang,43.2,45.4,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Ngawi,JawaTimur,Sedang,44.0,59.4,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Ngawi,JawaTimur,Sedang,42.5,67.8,0.0,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Ngawi,JawaTimur,Sedang,42.5,60.8,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Ngawi,JawaTimur,Sedang,42.5,50.2,0.0,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Ngawi,JawaTimur,Sedang,42.5,32.1,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Ngawi,JawaTimur,Ringan/tidak ada,37.2,8.8,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Ngawi,JawaTimur,Ringan/tidak ada,34.2,0.0,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Ngawi,JawaTimur,Ringan/tidak ada,42.2,6.6,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Ngawi,JawaTimur,Ringan/tidak ada,30.8,0.0,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Ngawi,JawaTimur,Ringan/tidak ada,38.2,2.2,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Ngawi,JawaTimur,Ringan/tidak ada,34.5,0.0,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Ngawi,JawaTimur,Ringan/tidak ada,33.8,0.0,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Ngawi,JawaTimur,Ringan/tidak ada,33.8,0.0,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Ngawi,JawaTimur,Ringan/tidak ada,35.2,0.4,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Ngawi,JawaTimur,Ringan/tidak ada,42.5,18.1,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Ngawi,JawaTimur,Ringan/tidak ada,42.5,9.2,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,32.5,0.0,0.0,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,41.0,5.3,0.0,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,36.8,0.9,0.0,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,28.2,0.0,0.0,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,29.5,0.0,0.0,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,35.8,1.8,0.0,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,46.0,10.6,0.0,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,35.5,1.8,0.0,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,33.5,0.0,0.0,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,36.8,0.9,0.0,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Pati,JawaTengah,Sedang,48.0,26.4,4.0,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Pati,JawaTengah,Lebat,57.0,38.7,15.4,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Pati,JawaTengah,Lebat,53.0,45.8,15.0,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Pati,JawaTengah,Sedang,49.2,40.1,5.7,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Pati,JawaTengah,Sedang,46.0,25.1,2.2,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,38.8,7.5,0.0,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,36.8,1.3,0.0,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,48.2,1.8,0.0,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,44.8,9.7,0.0,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,39.2,5.3,0.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,45.2,9.7,0.0,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,40.8,5.7,0.0,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,37.2,2.6,0.0,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,44.0,12.3,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,39.8,7.0,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,41.2,3.5,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,39.8,4.4,0.0,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,40.0,8.4,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,34.5,0.0,0.0,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,34.8,0.0,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,33.0,0.0,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,34.5,0.0,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,27.5,0.0,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,23.5,0.0,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,18.0,0.0,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,23.0,0.0,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,38.0,2.2,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,37.0,0.4,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,32.2,0.0,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Pati,JawaTengah,Ringan/tidak ada,42.5,4.4,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Pati,JawaTengah,Sedang,48.2,33.0,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Grobogan,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Grobogan,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Grobogan,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Grobogan,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Grobogan,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Grobogan,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Grobogan,JawaTengah,Ringan/tidak ada,16.2,0.0,0.0,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Grobogan,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Grobogan,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Grobogan,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Grobogan,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Grobogan,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Grobogan,JawaTengah,Ringan/tidak ada,38.2,8.8,0.0,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Grobogan,JawaTengah,Sedang,45.5,29.5,0.0,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Grobogan,JawaTengah,Ringan/tidak ada,36.5,9.7,0.0,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Grobogan,JawaTengah,Sedang,49.0,56.8,6.2,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Grobogan,JawaTengah,Sedang,52.2,92.9,6.2,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Grobogan,JawaTengah,Sedang,47.2,105.7,2.6,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Grobogan,JawaTengah,Lebat,54.8,141.8,14.5,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Grobogan,JawaTengah,Lebat,50.8,177.9,15.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Grobogan,JawaTengah,Sedang,52.5,101.7,7.5,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Grobogan,JawaTengah,Sedang,52.2,74.4,7.5,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Grobogan,JawaTengah,Sedang,42.5,29.5,0.0,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Grobogan,JawaTengah,Sedang,44.0,31.7,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Grobogan,JawaTengah,Sedang,42.0,31.7,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Grobogan,JawaTengah,Sedang,43.0,25.1,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Grobogan,JawaTengah,Sedang,42.5,20.3,0.0,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Grobogan,JawaTengah,Ringan/tidak ada,45.5,17.2,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Grobogan,JawaTengah,Ringan/tidak ada,35.5,2.6,0.0,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Grobogan,JawaTengah,Ringan/tidak ada,33.5,0.0,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Grobogan,JawaTengah,Ringan/tidak ada,34.5,0.0,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Grobogan,JawaTengah,Ringan/tidak ada,34.5,0.0,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Grobogan,JawaTengah,Ringan/tidak ada,38.5,12.8,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Grobogan,JawaTengah,Ringan/tidak ada,38.0,12.8,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Grobogan,JawaTengah,Sedang,37.2,22.5,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Grobogan,JawaTengah,Sedang,42.5,32.1,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Grobogan,JawaTengah,Ringan/tidak ada,42.5,14.1,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Grobogan,JawaTengah,Sedang,40.5,22.9,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Grobogan,JawaTengah,Sedang,47.8,88.5,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Grobogan,JawaTengah,Sedang,43.0,48.0,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Grobogan,JawaTengah,Sedang,39.8,33.0,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Bojonegoro,JawaTimur,Ringan/tidak ada,21.0,0.0,0.0,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Bojonegoro,JawaTimur,Ringan/tidak ada,20.8,0.0,0.0,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Bojonegoro,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Bojonegoro,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Bojonegoro,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Bojonegoro,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Bojonegoro,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Bojonegoro,JawaTimur,Ringan/tidak ada,16.0,0.0,0.0,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Bojonegoro,JawaTimur,Ringan/tidak ada,20.2,0.0,0.0,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Bojonegoro,JawaTimur,Ringan/tidak ada,36.0,0.4,0.0,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Bojonegoro,JawaTimur,Ringan/tidak ada,42.5,8.8,0.0,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Bojonegoro,JawaTimur,Ringan/tidak ada,44.0,11.4,0.0,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Bojonegoro,JawaTimur,Ringan/tidak ada,37.2,2.2,0.0,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Bojonegoro,JawaTimur,Ringan/tidak ada,35.5,3.5,0.0,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Bojonegoro,JawaTimur,Ringan/tidak ada,40.5,7.9,0.0,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Bojonegoro,JawaTimur,Sedang,42.5,21.6,0.0,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Bojonegoro,JawaTimur,Ringan/tidak ada,41.0,6.6,0.0,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Bojonegoro,JawaTimur,Sedang,43.0,42.7,0.0,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Bojonegoro,JawaTimur,Sedang,44.2,66.5,0.0,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Bojonegoro,JawaTimur,Sedang,45.8,111.4,0.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Bojonegoro,JawaTimur,Sedang,57.0,238.2,0.0,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Bojonegoro,JawaTimur,Sedang,52.0,339.9,2.6,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Bojonegoro,JawaTimur,Sedang,49.5,386.6,5.3,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Bojonegoro,JawaTimur,Sedang,53.0,454.9,6.6,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Bojonegoro,JawaTimur,Sedang,49.8,433.3,4.4,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Bojonegoro,JawaTimur,Lebat,53.0,422.3,17.6,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Bojonegoro,JawaTimur,Lebat,53.0,449.1,21.1,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Bojonegoro,JawaTimur,Lebat,53.2,399.4,17.2,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Bojonegoro,JawaTimur,Lebat,50.0,414.8,22.9,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Bojonegoro,JawaTimur,Lebat,48.5,343.0,13.2,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Bojonegoro,JawaTimur,Sedang,50.5,312.6,1.3,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Bojonegoro,JawaTimur,Sedang,46.2,221.0,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Bojonegoro,JawaTimur,Sedang,47.8,132.5,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Bojonegoro,JawaTimur,Sedang,44.5,67.4,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Bojonegoro,JawaTimur,Sedang,49.5,39.2,1.8,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Bojonegoro,JawaTimur,Ringan/tidak ada,50.8,10.1,1.8,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Bojonegoro,JawaTimur,Ringan/tidak ada,43.0,4.0,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Bojonegoro,JawaTimur,Ringan/tidak ada,42.5,14.5,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Bojonegoro,JawaTimur,Ringan/tidak ada,50.8,12.3,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Bojonegoro,JawaTimur,Sedang,43.5,21.6,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Bojonegoro,JawaTimur,Sedang,47.8,35.7,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Blora,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Blora,JawaTengah,Ringan/tidak ada,39.5,1.8,0.0,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Blora,JawaTengah,Ringan/tidak ada,42.5,5.3,0.0,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Blora,JawaTengah,Ringan/tidak ada,30.5,0.0,0.0,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Blora,JawaTengah,Ringan/tidak ada,29.5,0.0,0.0,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Blora,JawaTengah,Ringan/tidak ada,27.2,0.0,0.0,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Blora,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Blora,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Blora,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Blora,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Blora,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Blora,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Blora,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Blora,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Blora,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Blora,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Blora,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Blora,JawaTengah,Ringan/tidak ada,18.0,0.0,0.0,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Blora,JawaTengah,Ringan/tidak ada,18.8,0.0,0.0,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Blora,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Blora,JawaTengah,Ringan/tidak ada,16.8,0.0,0.0,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Blora,JawaTengah,Ringan/tidak ada,34.5,0.0,0.0,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Blora,JawaTengah,Ringan/tidak ada,34.8,0.0,0.0,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Blora,JawaTengah,Ringan/tidak ada,19.5,0.0,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Blora,JawaTengah,Ringan/tidak ada,30.8,0.0,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Blora,JawaTengah,Ringan/tidak ada,42.5,2.6,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Blora,JawaTengah,Sedang,46.0,24.7,0.0,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Blora,JawaTengah,Sedang,43.2,54.2,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Blora,JawaTengah,Sedang,45.2,49.3,1.8,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Blora,JawaTengah,Sedang,47.8,126.8,1.8,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Blora,JawaTengah,Sedang,50.5,157.2,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Blora,JawaTengah,Sedang,49.0,153.2,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Blora,JawaTengah,Sedang,48.2,199.9,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Blora,JawaTengah,Sedang,46.8,224.6,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Blora,JawaTengah,Sedang,49.0,236.0,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Blora,JawaTengah,Sedang,47.8,212.7,4.4,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Blora,JawaTengah,Sedang,48.5,238.2,4.4,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Blora,JawaTengah,Lebat,51.0,221.0,16.3,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Blora,JawaTengah,Lebat,48.5,199.5,16.3,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Blora,JawaTengah,Sedang,47.2,150.2,3.1,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Blora,JawaTengah,Sedang,54.0,147.5,3.1,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Bondowoso,JawaTimur,Sedang,42.5,47.6,0.0,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Bondowoso,JawaTimur,Sedang,42.5,27.7,0.0,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Bondowoso,JawaTimur,Sedang,49.2,37.4,0.9,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Bondowoso,JawaTimur,Sedang,50.8,42.7,1.3,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Bondowoso,JawaTimur,Sedang,44.5,30.4,0.0,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Bondowoso,JawaTimur,Sedang,47.0,38.3,0.9,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Bondowoso,JawaTimur,Sedang,49.8,44.9,1.3,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Bondowoso,JawaTimur,Sedang,46.2,31.3,0.0,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Bondowoso,JawaTimur,Sedang,45.8,42.7,0.0,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Bondowoso,JawaTimur,Sedang,44.8,40.5,0.0,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Bondowoso,JawaTimur,Sedang,51.8,45.8,0.9,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Bondowoso,JawaTimur,Sedang,45.8,37.4,0.9,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Bondowoso,JawaTimur,Sedang,43.0,24.2,0.0,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Bondowoso,JawaTimur,Ringan/tidak ada,48.5,17.2,0.4,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Bondowoso,JawaTimur,Sedang,45.2,33.5,0.4,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Bondowoso,JawaTimur,Sedang,46.0,36.5,0.0,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Bondowoso,JawaTimur,Ringan/tidak ada,42.5,15.0,0.0,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Bondowoso,JawaTimur,Ringan/tidak ada,40.8,4.4,0.0,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Bondowoso,JawaTimur,Ringan/tidak ada,33.8,0.0,0.0,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Bondowoso,JawaTimur,Ringan/tidak ada,42.5,0.4,0.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Bondowoso,JawaTimur,Ringan/tidak ada,23.0,0.0,0.0,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Bondowoso,JawaTimur,Ringan/tidak ada,27.0,0.0,0.0,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Bondowoso,JawaTimur,Ringan/tidak ada,28.5,0.0,0.0,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Bondowoso,JawaTimur,Ringan/tidak ada,30.2,0.0,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Bondowoso,JawaTimur,Ringan/tidak ada,36.5,0.9,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Bondowoso,JawaTimur,Ringan/tidak ada,25.5,0.0,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Bondowoso,JawaTimur,Ringan/tidak ada,21.0,0.0,0.0,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Bondowoso,JawaTimur,Ringan/tidak ada,21.2,0.0,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Bondowoso,JawaTimur,Ringan/tidak ada,15.2,0.0,0.0,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Bondowoso,JawaTimur,Ringan/tidak ada,23.0,0.0,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Bondowoso,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Bondowoso,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Bondowoso,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Bondowoso,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Bondowoso,JawaTimur,Ringan/tidak ada,17.2,0.0,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Bondowoso,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Bondowoso,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Bondowoso,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Bondowoso,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Bondowoso,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Bondowoso,JawaTimur,Ringan/tidak ada,16.2,0.0,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Jember,JawaTimur,Sedang,52.0,92.0,2.6,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Jember,JawaTimur,Sedang,54.2,113.6,4.4,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Jember,JawaTimur,Sedang,49.2,103.9,2.2,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Jember,JawaTimur,Sedang,47.8,118.4,1.8,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Jember,JawaTimur,Sedang,48.5,96.9,1.3,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Jember,JawaTimur,Sedang,47.0,59.9,0.9,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Jember,JawaTimur,Sedang,46.0,53.7,0.4,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Jember,JawaTimur,Sedang,44.2,27.3,0.0,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Jember,JawaTimur,Sedang,46.0,52.4,0.0,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Jember,JawaTimur,Ringan/tidak ada,46.8,18.5,0.0,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Jember,JawaTimur,Sedang,47.0,32.1,0.0,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Jember,JawaTimur,Sedang,49.0,32.6,0.0,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Jember,JawaTimur,Sedang,45.5,30.8,0.0,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Jember,JawaTimur,Sedang,43.5,29.1,0.0,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Jember,JawaTimur,Ringan/tidak ada,40.5,17.6,0.0,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Jember,JawaTimur,Sedang,44.0,29.1,0.0,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Jember,JawaTimur,Sedang,44.0,48.4,0.0,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Jember,JawaTimur,Sedang,46.2,56.8,0.0,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Jember,JawaTimur,Sedang,44.5,67.4,0.0,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Jember,JawaTimur,Sedang,45.5,77.5,0.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Jember,JawaTimur,Sedang,48.2,86.7,0.0,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Jember,JawaTimur,Sedang,49.2,107.9,0.0,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Jember,JawaTimur,Sedang,48.2,97.8,0.0,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Jember,JawaTimur,Sedang,46.8,85.4,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Jember,JawaTimur,Sedang,45.5,68.3,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Jember,JawaTimur,Sedang,50.5,48.0,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Jember,JawaTimur,Sedang,45.8,37.9,0.0,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Jember,JawaTimur,Ringan/tidak ada,42.5,16.7,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Jember,JawaTimur,Ringan/tidak ada,37.8,4.4,0.0,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Jember,JawaTimur,Ringan/tidak ada,29.2,0.0,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Jember,JawaTimur,Ringan/tidak ada,26.2,0.0,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Jember,JawaTimur,Ringan/tidak ada,31.2,0.0,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Jember,JawaTimur,Ringan/tidak ada,25.5,0.0,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Jember,JawaTimur,Ringan/tidak ada,33.0,0.0,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Jember,JawaTimur,Ringan/tidak ada,17.2,0.0,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Jember,JawaTimur,Ringan/tidak ada,19.5,0.0,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Jember,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Jember,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Jember,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Jember,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Jember,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Jombang,JawaTimur,Sedang,49.5,23.3,0.9,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Jombang,JawaTimur,Ringan/tidak ada,55.0,17.6,2.6,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Jombang,JawaTimur,Ringan/tidak ada,47.2,12.3,0.0,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Jombang,JawaTimur,Sedang,46.0,22.9,0.0,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Jombang,JawaTimur,Sedang,46.0,40.1,1.8,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Jombang,JawaTimur,Sedang,49.2,33.5,0.0,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Jombang,JawaTimur,Sedang,46.2,42.7,0.0,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Jombang,JawaTimur,Sedang,48.0,39.6,0.0,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Jombang,JawaTimur,Sedang,47.8,55.0,3.1,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Jombang,JawaTimur,Sedang,48.2,52.8,3.1,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Jombang,JawaTimur,Sedang,49.0,105.7,0.9,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Jombang,JawaTimur,Sedang,51.8,148.8,2.2,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Jombang,JawaTimur,Sedang,51.0,158.5,0.0,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Jombang,JawaTimur,Sedang,47.2,218.0,0.0,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Jombang,JawaTimur,Sedang,51.5,225.9,0.0,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Jombang,JawaTimur,Sedang,50.5,181.0,0.9,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Jombang,JawaTimur,Sedang,52.0,128.1,0.9,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Jombang,JawaTimur,Sedang,49.5,84.1,0.4,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Jombang,JawaTimur,Sedang,46.2,75.7,0.4,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Jombang,JawaTimur,Sedang,45.5,67.8,0.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Jombang,JawaTimur,Sedang,44.5,37.9,0.0,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Jombang,JawaTimur,Sedang,44.5,31.7,0.0,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Jombang,JawaTimur,Sedang,44.5,31.3,0.0,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Jombang,JawaTimur,Ringan/tidak ada,44.0,15.9,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Jombang,JawaTimur,Ringan/tidak ada,41.0,7.9,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Jombang,JawaTimur,Ringan/tidak ada,44.0,3.1,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Jombang,JawaTimur,Ringan/tidak ada,36.0,0.4,0.0,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Jombang,JawaTimur,Ringan/tidak ada,42.5,1.3,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Jombang,JawaTimur,Ringan/tidak ada,44.0,7.0,0.0,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Jombang,JawaTimur,Ringan/tidak ada,48.2,7.9,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Jombang,JawaTimur,Ringan/tidak ada,45.2,9.2,0.9,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Jombang,JawaTimur,Ringan/tidak ada,47.2,5.7,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Jombang,JawaTimur,Ringan/tidak ada,48.5,14.1,0.9,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Jombang,JawaTimur,Sedang,50.0,20.3,0.9,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Jombang,JawaTimur,Ringan/tidak ada,51.0,12.8,0.9,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Jombang,JawaTimur,Ringan/tidak ada,53.0,18.1,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Jombang,JawaTimur,Sedang,51.5,35.7,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Jombang,JawaTimur,Sedang,50.0,38.3,0.9,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Jombang,JawaTimur,Sedang,49.8,41.4,0.9,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Jombang,JawaTimur,Sedang,47.8,52.8,0.9,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Jombang,JawaTimur,Sedang,51.0,55.5,0.9,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Kediri,JawaTimur,Sedang,54.0,112.7,0.0,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Kediri,JawaTimur,Sedang,50.0,135.6,2.6,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Kediri,JawaTimur,Sedang,47.8,129.5,2.6,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Kediri,JawaTimur,Sedang,48.5,142.7,0.4,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Kediri,JawaTimur,Sedang,53.2,150.2,3.5,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Kediri,JawaTimur,Sedang,46.2,147.1,3.1,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Kediri,JawaTimur,Sedang,48.5,148.4,0.4,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Kediri,JawaTimur,Sedang,48.5,140.9,2.6,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Kediri,JawaTimur,Sedang,45.8,131.2,1.3,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Kediri,JawaTimur,Sedang,48.0,112.7,0.0,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Kediri,JawaTimur,Sedang,46.8,61.2,0.0,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Kediri,JawaTimur,Sedang,51.5,42.7,2.6,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,43.0,17.6,0.0,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,43.0,15.9,0.0,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,45.5,11.0,0.0,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,38.2,3.5,0.0,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,37.0,1.8,0.0,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,42.2,2.2,0.0,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,34.5,0.0,0.0,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,38.0,1.8,0.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,42.5,0.4,0.0,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,34.5,0.0,0.0,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,30.2,0.0,0.0,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,28.0,0.0,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,30.2,0.0,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,19.8,0.0,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,17.5,0.0,0.0,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,21.8,0.0,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,20.8,0.0,0.0,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,36.8,1.3,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,45.8,8.8,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,51.8,14.1,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,43.2,15.9,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,41.8,12.3,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,45.2,11.9,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,39.5,5.3,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,43.2,11.0,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,44.5,5.7,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,44.0,8.4,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,46.8,11.9,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Kediri,JawaTimur,Ringan/tidak ada,47.8,15.9,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Madiun,JawaTimur,Sedang,47.0,22.5,0.0,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Madiun,JawaTimur,Ringan/tidak ada,46.8,14.5,0.0,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Madiun,JawaTimur,Ringan/tidak ada,37.8,7.0,0.0,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Madiun,JawaTimur,Ringan/tidak ada,41.2,17.2,0.0,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Madiun,JawaTimur,Ringan/tidak ada,39.5,7.9,0.0,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Madiun,JawaTimur,Sedang,40.8,22.9,0.0,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Madiun,JawaTimur,Sedang,45.8,25.1,0.0,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Madiun,JawaTimur,Sedang,48.0,53.7,0.0,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Madiun,JawaTimur,Sedang,48.5,94.7,1.3,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Madiun,JawaTimur,Sedang,50.8,70.9,1.3,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Madiun,JawaTimur,Sedang,41.8,41.8,0.0,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Madiun,JawaTimur,Sedang,41.8,30.4,0.0,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Madiun,JawaTimur,Sedang,47.2,45.4,0.4,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Madiun,JawaTimur,Sedang,44.8,50.2,0.0,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Madiun,JawaTimur,Sedang,46.0,63.4,1.8,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Madiun,JawaTimur,Sedang,47.0,53.7,0.4,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Madiun,JawaTimur,Sedang,45.5,40.1,1.8,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Madiun,JawaTimur,Sedang,40.0,20.3,0.0,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Madiun,JawaTimur,Sedang,41.2,22.0,0.0,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Madiun,JawaTimur,Sedang,44.0,22.0,0.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Madiun,JawaTimur,Ringan/tidak ada,39.5,15.4,0.0,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Madiun,JawaTimur,Ringan/tidak ada,37.8,11.4,0.0,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Madiun,JawaTimur,Ringan/tidak ada,43.5,18.1,0.0,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Madiun,JawaTimur,Ringan/tidak ada,42.0,16.7,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Madiun,JawaTimur,Sedang,42.5,22.0,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Madiun,JawaTimur,Ringan/tidak ada,42.5,7.0,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Madiun,JawaTimur,Ringan/tidak ada,35.8,0.4,0.0,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Madiun,JawaTimur,Ringan/tidak ada,30.2,0.0,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Madiun,JawaTimur,Ringan/tidak ada,25.2,0.0,0.0,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Madiun,JawaTimur,Ringan/tidak ada,20.2,0.0,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Madiun,JawaTimur,Ringan/tidak ada,24.0,0.0,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Madiun,JawaTimur,Ringan/tidak ada,24.5,0.0,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Madiun,JawaTimur,Ringan/tidak ada,26.2,0.0,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Madiun,JawaTimur,Ringan/tidak ada,26.8,0.0,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Madiun,JawaTimur,Ringan/tidak ada,28.0,0.0,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Madiun,JawaTimur,Ringan/tidak ada,30.5,0.0,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Madiun,JawaTimur,Ringan/tidak ada,31.8,0.0,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Madiun,JawaTimur,Ringan/tidak ada,31.0,0.0,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Madiun,JawaTimur,Ringan/tidak ada,30.2,0.0,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Madiun,JawaTimur,Ringan/tidak ada,30.8,0.0,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Madiun,JawaTimur,Ringan/tidak ada,31.2,0.0,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Magetan,JawaTimur,Sedang,45.5,28.6,0.0,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Magetan,JawaTimur,Sedang,44.0,20.7,0.0,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,40.0,18.1,0.0,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,39.8,2.2,0.0,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,29.8,0.0,0.0,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,23.0,0.0,0.0,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,18.2,0.0,0.0,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,24.0,0.0,0.0,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,18.2,0.0,0.0,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,23.2,0.0,0.0,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,16.0,0.0,0.0,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,17.5,0.0,0.0,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,24.8,0.0,0.0,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,22.2,0.0,0.0,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,27.2,0.0,0.0,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,24.5,0.0,0.0,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,23.2,0.0,0.0,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,41.8,0.4,0.0,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,32.2,0.0,0.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,42.5,1.8,0.0,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,28.5,0.0,0.0,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,42.5,1.3,0.0,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,26.8,0.0,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,42.5,0.9,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,42.5,1.3,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,42.5,1.3,0.0,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,34.8,0.0,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,31.0,0.0,0.0,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,30.2,0.0,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,35.5,0.9,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,43.2,7.0,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,40.8,11.4,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,35.5,4.8,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,38.8,7.5,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,37.2,4.8,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,36.0,2.2,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,27.2,0.0,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,30.8,0.0,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,33.8,0.0,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Magetan,JawaTimur,Ringan/tidak ada,42.5,1.8,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Mojokerto,JawaTimur,Sedang,50.5,69.1,4.4,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Mojokerto,JawaTimur,Sedang,55.0,85.9,8.4,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Mojokerto,JawaTimur,Sedang,54.0,111.0,5.7,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Mojokerto,JawaTimur,Sedang,55.5,118.0,8.8,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Mojokerto,JawaTimur,Sedang,54.8,107.9,6.6,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Mojokerto,JawaTimur,Sedang,50.8,81.9,7.0,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Mojokerto,JawaTimur,Sedang,47.8,63.0,4.0,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Mojokerto,JawaTimur,Sedang,51.0,58.6,4.0,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Mojokerto,JawaTimur,Sedang,52.2,50.6,4.0,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Mojokerto,JawaTimur,Sedang,50.8,47.6,4.8,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Mojokerto,JawaTimur,Sedang,49.0,47.6,2.2,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Mojokerto,JawaTimur,Sedang,52.0,44.9,1.8,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Mojokerto,JawaTimur,Sedang,53.2,37.4,0.4,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Mojokerto,JawaTimur,Sedang,56.5,33.0,0.0,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Mojokerto,JawaTimur,Ringan/tidak ada,45.8,11.9,0.0,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Mojokerto,JawaTimur,Ringan/tidak ada,49.0,7.5,0.0,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Mojokerto,JawaTimur,Ringan/tidak ada,44.5,4.8,0.0,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Mojokerto,JawaTimur,Ringan/tidak ada,48.0,8.4,0.4,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Mojokerto,JawaTimur,Ringan/tidak ada,45.2,4.8,0.4,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Mojokerto,JawaTimur,Ringan/tidak ada,42.5,4.8,0.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Mojokerto,JawaTimur,Ringan/tidak ada,44.2,4.4,0.0,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Mojokerto,JawaTimur,Ringan/tidak ada,41.8,4.4,0.0,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Mojokerto,JawaTimur,Ringan/tidak ada,43.5,10.1,0.0,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Mojokerto,JawaTimur,Ringan/tidak ada,38.2,4.0,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Mojokerto,JawaTimur,Ringan/tidak ada,37.0,0.9,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Mojokerto,JawaTimur,Ringan/tidak ada,42.5,3.1,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Mojokerto,JawaTimur,Ringan/tidak ada,47.0,6.2,0.9,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Mojokerto,JawaTimur,Ringan/tidak ada,44.2,4.4,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Mojokerto,JawaTimur,Ringan/tidak ada,42.5,1.3,0.0,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Mojokerto,JawaTimur,Ringan/tidak ada,27.0,0.0,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Mojokerto,JawaTimur,Ringan/tidak ada,25.8,0.0,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Mojokerto,JawaTimur,Ringan/tidak ada,31.2,0.0,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Mojokerto,JawaTimur,Ringan/tidak ada,21.8,0.0,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Mojokerto,JawaTimur,Ringan/tidak ada,28.0,0.0,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Mojokerto,JawaTimur,Ringan/tidak ada,40.5,0.9,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Mojokerto,JawaTimur,Ringan/tidak ada,31.2,0.0,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Mojokerto,JawaTimur,Ringan/tidak ada,42.5,1.8,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Mojokerto,JawaTimur,Ringan/tidak ada,36.0,0.4,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Mojokerto,JawaTimur,Ringan/tidak ada,32.2,0.0,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Mojokerto,JawaTimur,Ringan/tidak ada,32.0,0.0,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Mojokerto,JawaTimur,Ringan/tidak ada,33.0,0.0,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Nganjuk,JawaTimur,Sedang,47.8,25.1,1.3,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Nganjuk,JawaTimur,Sedang,44.8,27.3,0.0,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Nganjuk,JawaTimur,Ringan/tidak ada,44.0,11.4,0.0,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Nganjuk,JawaTimur,Sedang,45.8,26.4,0.0,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Nganjuk,JawaTimur,Sedang,44.2,40.1,0.0,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Nganjuk,JawaTimur,Sedang,47.8,54.2,1.3,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Nganjuk,JawaTimur,Sedang,48.2,54.6,1.3,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Nganjuk,JawaTimur,Sedang,48.0,74.9,0.0,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Nganjuk,JawaTimur,Sedang,47.2,49.3,1.3,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Nganjuk,JawaTimur,Sedang,43.0,37.9,0.0,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Nganjuk,JawaTimur,Sedang,51.8,45.8,0.0,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Nganjuk,JawaTimur,Sedang,45.8,23.8,0.0,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Nganjuk,JawaTimur,Ringan/tidak ada,42.5,18.1,0.0,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Nganjuk,JawaTimur,Sedang,42.5,25.5,0.0,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Nganjuk,JawaTimur,Sedang,48.5,29.5,0.0,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Nganjuk,JawaTimur,Sedang,51.0,51.1,0.0,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Nganjuk,JawaTimur,Sedang,46.8,71.8,0.0,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Nganjuk,JawaTimur,Sedang,43.0,86.3,0.0,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Nganjuk,JawaTimur,Sedang,45.2,63.4,0.0,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Nganjuk,JawaTimur,Sedang,44.5,62.5,0.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Nganjuk,JawaTimur,Sedang,42.5,62.1,0.0,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Nganjuk,JawaTimur,Sedang,45.8,55.9,0.0,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Nganjuk,JawaTimur,Sedang,42.5,29.5,0.0,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Nganjuk,JawaTimur,Ringan/tidak ada,40.0,7.5,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Nganjuk,JawaTimur,Ringan/tidak ada,37.8,3.5,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Nganjuk,JawaTimur,Ringan/tidak ada,35.2,0.9,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Nganjuk,JawaTimur,Ringan/tidak ada,31.0,0.0,0.0,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Nganjuk,JawaTimur,Ringan/tidak ada,24.0,0.0,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Nganjuk,JawaTimur,Ringan/tidak ada,22.0,0.0,0.0,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Nganjuk,JawaTimur,Ringan/tidak ada,36.8,0.4,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Nganjuk,JawaTimur,Ringan/tidak ada,39.2,2.6,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Nganjuk,JawaTimur,Ringan/tidak ada,33.2,0.0,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Nganjuk,JawaTimur,Ringan/tidak ada,33.2,0.0,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Nganjuk,JawaTimur,Ringan/tidak ada,42.5,5.3,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Nganjuk,JawaTimur,Ringan/tidak ada,38.2,4.8,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Nganjuk,JawaTimur,Ringan/tidak ada,38.8,9.2,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Nganjuk,JawaTimur,Ringan/tidak ada,48.0,7.5,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Nganjuk,JawaTimur,Ringan/tidak ada,44.0,17.6,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Nganjuk,JawaTimur,Ringan/tidak ada,44.0,15.0,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Nganjuk,JawaTimur,Sedang,42.5,20.3,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Nganjuk,JawaTimur,Ringan/tidak ada,43.0,9.7,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Ponorogo,JawaTimur,Sedang,48.5,45.4,1.8,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Ponorogo,JawaTimur,Sedang,46.8,28.2,0.0,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,40.5,9.2,0.0,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,41.0,7.5,0.0,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,39.5,3.1,0.0,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,39.2,10.6,0.0,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,42.2,9.2,0.0,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Ponorogo,JawaTimur,Sedang,45.5,21.1,0.0,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,50.5,15.4,4.4,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Ponorogo,JawaTimur,Sedang,50.8,28.2,2.6,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Ponorogo,JawaTimur,Sedang,42.2,35.2,0.0,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,44.8,18.1,0.0,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,47.2,16.3,1.3,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Ponorogo,JawaTimur,Sedang,49.5,33.9,2.2,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Ponorogo,JawaTimur,Sedang,45.2,47.6,0.0,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Ponorogo,JawaTimur,Sedang,49.2,46.7,1.3,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,43.2,17.2,0.0,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,42.2,10.6,0.0,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,43.2,17.2,0.0,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Ponorogo,JawaTimur,Sedang,45.5,23.8,0.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Ponorogo,JawaTimur,Sedang,43.0,22.5,0.0,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Ponorogo,JawaTimur,Sedang,43.5,25.1,0.0,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Ponorogo,JawaTimur,Sedang,49.0,20.7,2.2,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,38.5,11.9,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,36.0,4.4,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,34.5,0.0,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,37.2,2.6,0.0,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,28.0,0.0,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,16.8,0.0,0.0,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,18.8,0.0,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,30.8,0.0,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,26.2,0.0,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,35.8,0.4,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,34.2,0.0,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,32.2,0.0,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,38.8,3.5,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,39.8,2.2,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,37.0,1.3,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,38.5,7.5,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,41.8,15.4,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Ponorogo,JawaTimur,Ringan/tidak ada,38.8,3.1,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Situbondo,JawaTimur,Sedang,52.0,218.0,5.3,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Situbondo,JawaTimur,Sedang,49.5,236.9,5.3,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Situbondo,JawaTimur,Sedang,56.8,209.2,4.8,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Situbondo,JawaTimur,Sedang,48.0,185.8,2.6,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Situbondo,JawaTimur,Sedang,47.0,147.1,0.4,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Situbondo,JawaTimur,Sedang,45.2,136.1,0.9,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Situbondo,JawaTimur,Sedang,46.8,111.8,1.8,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Situbondo,JawaTimur,Sedang,46.0,74.9,0.0,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Situbondo,JawaTimur,Sedang,44.0,33.0,0.0,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,45.2,15.4,0.0,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,43.2,14.5,0.0,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,42.2,10.1,0.0,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,43.2,8.8,0.0,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,37.2,7.5,0.0,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,44.2,5.3,0.0,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,40.5,7.9,0.0,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,44.8,11.0,0.0,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,39.2,3.1,0.0,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,35.8,1.8,0.0,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,31.8,0.0,0.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,26.2,0.0,0.0,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,34.5,0.0,0.0,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,27.0,0.0,0.0,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,26.0,0.0,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,28.2,0.0,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,23.0,0.0,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,26.2,0.0,0.0,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,30.8,0.0,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,30.5,0.0,0.0,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,31.0,0.0,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,22.5,0.0,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,20.2,0.0,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,22.0,0.0,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,23.5,0.0,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,15.8,0.0,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,23.5,0.0,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,17.5,0.0,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,18.5,0.0,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,22.5,0.0,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,15.2,0.0,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Situbondo,JawaTimur,Ringan/tidak ada,22.2,0.0,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Sukoharjo,JawaTengah,Sedang,45.2,38.3,0.0,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Sukoharjo,JawaTengah,Sedang,47.8,65.6,0.0,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Sukoharjo,JawaTengah,Sedang,44.0,60.8,0.0,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Sukoharjo,JawaTengah,Sedang,41.0,29.9,0.0,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,38.2,8.4,0.0,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,33.8,0.0,0.0,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,24.2,0.0,0.0,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,25.8,0.0,0.0,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,15.5,0.0,0.0,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,18.5,0.0,0.0,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,17.2,0.0,0.0,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,16.8,0.0,0.0,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,17.0,0.0,0.0,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,17.5,0.0,0.0,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,19.5,0.0,0.0,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,21.0,0.0,0.0,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,21.8,0.0,0.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,21.2,0.0,0.0,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,19.5,0.0,0.0,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,21.0,0.0,0.0,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,21.2,0.0,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,21.2,0.0,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,22.2,0.0,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,20.8,0.0,0.0,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,18.8,0.0,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,17.2,0.0,0.0,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,17.5,0.0,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,16.0,0.0,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,15.8,0.0,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Sukoharjo,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Wonogiri,JawaTengah,Sedang,44.8,48.0,0.0,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,43.5,14.5,0.0,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,42.5,2.6,0.0,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,31.8,0.0,0.0,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,32.2,0.0,0.0,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,30.8,0.0,0.0,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,24.2,0.0,0.0,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,18.8,0.0,0.0,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,19.2,0.0,0.0,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,19.8,0.0,0.0,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,23.2,0.0,0.0,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,23.5,0.0,0.0,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,18.8,0.0,0.0,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,25.8,0.0,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,22.0,0.0,0.0,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,26.2,0.0,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,29.5,0.0,0.0,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,17.0,0.0,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,17.2,0.0,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,15.2,0.0,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,15.8,0.0,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,18.5,0.0,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,19.8,0.0,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Wonogiri,JawaTengah,Ringan/tidak ada,22.5,0.0,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Laut,,Sedang,49.5,69.6,3.1,0.0
+14:08,2026-03-30T14:08:22+07:00,Laut,,Sedang,50.8,61.6,3.5,0.0
+14:14,2026-03-30T14:14:22+07:00,Laut,,Sedang,56.8,69.1,0.0,0.0
+14:20,2026-03-30T14:20:21+07:00,Laut,,Sedang,49.0,59.4,1.8,0.0
+14:26,2026-03-30T14:26:22+07:00,Laut,,Sedang,49.2,82.3,7.5,0.0
+14:32,2026-03-30T14:32:22+07:00,Laut,,Sedang,50.5,94.7,4.0,0.0
+14:38,2026-03-30T14:38:22+07:00,Laut,,Sedang,47.2,89.4,0.0,0.0
+14:44,2026-03-30T14:44:21+07:00,Laut,,Sedang,50.5,101.7,0.0,0.0
+14:50,2026-03-30T14:50:22+07:00,Laut,,Sedang,48.0,66.0,0.0,0.0
+14:56,2026-03-30T14:56:22+07:00,Laut,,Sedang,46.2,27.3,0.0,0.0
+15:02,2026-03-30T15:02:22+07:00,Laut,,Ringan/tidak ada,43.2,11.4,0.0,0.0
+15:08,2026-03-30T15:08:22+07:00,Laut,,Ringan/tidak ada,49.8,7.5,0.9,0.0
+15:14,2026-03-30T15:14:22+07:00,Laut,,Sedang,54.0,20.7,1.8,0.0
+15:20,2026-03-30T15:20:23+07:00,Laut,,Sedang,53.2,35.2,0.9,0.0
+15:26,2026-03-30T15:26:22+07:00,Laut,,Sedang,54.8,42.7,0.9,0.0
+15:32,2026-03-30T15:32:23+07:00,Laut,,Sedang,47.2,51.5,0.9,0.0
+15:38,2026-03-30T15:38:23+07:00,Laut,,Sedang,52.5,63.4,2.2,0.0
+15:44,2026-03-30T15:44:22+07:00,Laut,,Sedang,48.2,74.0,2.6,0.0
+15:50,2026-03-30T15:50:23+07:00,Laut,,Sedang,47.2,58.6,1.3,0.0
+15:56,2026-03-30T15:56:22+07:00,Laut,,Sedang,49.0,49.3,0.4,0.0
+16:02,2026-03-30T16:02:23+07:00,Laut,,Sedang,46.2,51.5,0.0,0.0
+16:08,2026-03-30T16:08:22+07:00,Laut,,Sedang,51.0,39.6,0.0,0.0
+16:14,2026-03-30T16:14:23+07:00,Laut,,Sedang,53.5,41.4,0.0,0.0
+16:20,2026-03-30T16:20:23+07:00,Laut,,Sedang,43.2,33.0,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Laut,,Sedang,54.0,28.6,0.4,0.0
+16:32,2026-03-30T16:32:22+07:00,Laut,,Sedang,47.2,48.4,0.4,0.0
+16:38,2026-03-30T16:38:23+07:00,Laut,,Sedang,48.5,41.8,0.0,0.0
+16:44,2026-03-30T16:44:23+07:00,Laut,,Sedang,49.2,25.5,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Laut,,Sedang,44.8,29.9,0.0,0.0
+16:56,2026-03-30T16:56:22+07:00,Laut,,Sedang,49.8,38.3,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Laut,,Sedang,45.8,42.3,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Laut,,Sedang,46.8,22.0,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Laut,,Sedang,45.8,45.4,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Laut,,Sedang,49.0,57.7,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Laut,,Sedang,48.5,33.9,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Laut,,Sedang,44.0,27.3,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Laut,,Sedang,47.2,27.7,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Laut,,Sedang,46.2,26.0,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Laut,,Ringan/tidak ada,43.0,13.7,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Laut,,Ringan/tidak ada,49.5,7.5,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Laut,,Ringan/tidak ada,44.2,4.8,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,37.0,0.9,0.0,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,42.5,3.5,0.0,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Pamekasan,JawaTimur,Sedang,49.8,22.9,4.0,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,50.5,9.2,1.3,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,39.5,4.0,0.0,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,40.0,0.9,0.0,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,33.2,0.0,0.0,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,22.2,0.0,0.0,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,20.2,0.0,0.0,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,26.8,0.0,0.0,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,20.2,0.0,0.0,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,28.5,0.0,0.0,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,39.8,3.1,0.0,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,47.0,7.0,0.0,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,50.5,13.7,1.3,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,51.8,11.0,0.0,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,49.5,18.1,0.0,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,45.8,11.0,0.0,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,38.2,5.3,0.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,34.8,0.0,0.0,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,27.2,0.0,0.0,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,25.8,0.0,0.0,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,24.8,0.0,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,26.2,0.0,0.0,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,20.2,0.0,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,22.5,0.0,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,24.2,0.0,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,28.0,0.0,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,32.2,0.0,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,21.2,0.0,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,45.5,5.7,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,46.8,10.6,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,47.0,3.5,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,52.0,6.2,1.3,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,43.2,7.0,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Pamekasan,JawaTimur,Ringan/tidak ada,42.5,0.4,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,28.2,0.0,0.0,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,30.8,0.0,0.0,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,40.5,3.5,0.0,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Sragen,JawaTengah,Sedang,49.5,37.4,7.0,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Sragen,JawaTengah,Sedang,52.5,51.5,7.0,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Sragen,JawaTengah,Sedang,47.0,59.9,7.5,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Sragen,JawaTengah,Sedang,45.2,46.2,1.3,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Sragen,JawaTengah,Sedang,49.5,52.0,6.2,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Sragen,JawaTengah,Sedang,47.2,44.9,0.9,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Sragen,JawaTengah,Sedang,53.0,24.7,1.3,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Sragen,JawaTengah,Sedang,46.8,26.0,2.2,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Sragen,JawaTengah,Sedang,44.8,24.7,0.0,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Sragen,JawaTengah,Sedang,47.8,29.1,0.0,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,36.5,4.8,0.0,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,24.5,0.0,0.0,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,17.5,0.0,0.0,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,15.5,0.0,0.0,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,19.2,0.0,0.0,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,20.5,0.0,0.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,15.2,0.0,0.0,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,15.8,0.0,0.0,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,19.8,0.0,0.0,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,21.8,0.0,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,20.2,0.0,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,20.2,0.0,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,20.2,0.0,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,20.8,0.0,0.0,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,17.5,0.0,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,16.8,0.0,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,23.5,0.0,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,22.5,0.0,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,22.5,0.0,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,35.8,1.8,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,34.8,0.0,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,34.8,0.0,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,41.0,4.4,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Sragen,JawaTengah,Ringan/tidak ada,39.8,2.6,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,33.2,0.0,0.0,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,38.8,0.4,0.0,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,49.8,8.4,0.0,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,41.0,1.8,0.0,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Sumenep,JawaTimur,Sedang,44.2,25.5,0.0,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Sumenep,JawaTimur,Sedang,53.2,28.2,0.0,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Sumenep,JawaTimur,Sedang,54.2,28.6,1.8,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,51.0,15.0,1.8,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Sumenep,JawaTimur,Sedang,46.8,22.0,0.0,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,48.0,18.1,0.0,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,40.8,18.1,0.0,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,39.5,5.7,0.0,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,48.5,12.3,0.0,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,47.8,9.2,0.0,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,44.8,13.2,0.0,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,49.2,2.2,0.0,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,43.5,6.2,0.0,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,48.2,15.0,1.3,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,41.2,7.0,0.0,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,44.2,8.4,0.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,44.8,16.3,0.0,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Sumenep,JawaTimur,Sedang,47.8,20.3,0.0,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Sumenep,JawaTimur,Sedang,54.5,24.7,1.3,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,48.0,19.8,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,44.2,16.7,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,43.2,18.1,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,42.5,11.4,0.0,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,49.8,10.1,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,46.2,8.4,0.0,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,42.5,0.9,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,29.0,0.0,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,25.2,0.0,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,35.8,1.3,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,36.8,1.8,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,16.8,0.0,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,27.2,0.0,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,23.0,0.0,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Sumenep,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,33.0,0.0,0.0,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,24.8,0.0,0.0,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,16.0,0.0,0.0,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,45.5,0.9,0.0,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,40.5,0.9,0.0,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,40.0,3.5,0.0,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Boyolali,JawaTengah,Sedang,46.0,25.1,0.0,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,45.5,19.8,0.0,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,35.2,0.9,0.0,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,37.2,12.3,0.0,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,35.8,6.2,0.0,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,34.8,0.0,0.0,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,38.0,6.2,0.0,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,45.5,9.7,0.0,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,35.2,2.6,0.0,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,45.2,1.8,0.0,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,38.2,0.4,0.0,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,31.8,0.0,0.0,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,27.0,0.0,0.0,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,17.5,0.0,0.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,19.8,0.0,0.0,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,20.8,0.0,0.0,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,25.5,0.0,0.0,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,21.8,0.0,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,21.2,0.0,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,19.8,0.0,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,19.2,0.0,0.0,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,19.5,0.0,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,17.2,0.0,0.0,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,18.2,0.0,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,16.2,0.0,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,16.2,0.0,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,16.0,0.0,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,18.0,0.0,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,18.2,0.0,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,19.8,0.0,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,16.0,0.0,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Boyolali,JawaTengah,Ringan/tidak ada,16.0,0.0,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+14:08,2026-03-30T14:08:22+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+14:14,2026-03-30T14:14:22+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+14:20,2026-03-30T14:20:21+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+14:26,2026-03-30T14:26:22+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+14:32,2026-03-30T14:32:22+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,35.8,1.8,0.0,0.0
+14:38,2026-03-30T14:38:22+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,37.2,0.4,0.0,0.0
+14:44,2026-03-30T14:44:21+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,44.2,6.2,0.0,0.0
+14:50,2026-03-30T14:50:22+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,43.2,7.9,0.0,0.0
+14:56,2026-03-30T14:56:22+07:00,Kota Probolinggo,JawaTimur,Sedang,49.2,22.0,2.2,0.0
+15:02,2026-03-30T15:02:22+07:00,Kota Probolinggo,JawaTimur,Sedang,53.0,20.3,2.6,0.0
+15:08,2026-03-30T15:08:22+07:00,Kota Probolinggo,JawaTimur,Sedang,50.0,21.1,1.3,0.0
+15:14,2026-03-30T15:14:22+07:00,Kota Probolinggo,JawaTimur,Sedang,49.2,21.6,0.0,0.0
+15:20,2026-03-30T15:20:23+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,44.0,13.2,0.0,0.0
+15:26,2026-03-30T15:26:22+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,40.8,4.4,0.0,0.0
+15:32,2026-03-30T15:32:23+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,38.5,3.5,0.0,0.0
+15:38,2026-03-30T15:38:23+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,38.2,1.8,0.0,0.0
+15:44,2026-03-30T15:44:22+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,38.0,1.3,0.0,0.0
+15:50,2026-03-30T15:50:23+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,35.5,1.3,0.0,0.0
+15:56,2026-03-30T15:56:22+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,35.8,0.9,0.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,37.0,0.9,0.0,0.0
+16:08,2026-03-30T16:08:22+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,35.2,0.9,0.0,0.0
+16:14,2026-03-30T16:14:23+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,31.2,0.0,0.0,0.0
+16:20,2026-03-30T16:20:23+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,30.2,0.0,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,26.2,0.0,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,29.0,0.0,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,30.2,0.0,0.0,0.0
+16:44,2026-03-30T16:44:23+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,32.2,0.0,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,31.0,0.0,0.0,0.0
+16:56,2026-03-30T16:56:22+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,31.0,0.0,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,29.2,0.0,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,26.0,0.0,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,17.0,0.0,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kota Probolinggo,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,20.8,0.0,0.0,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,18.5,0.0,0.0,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,28.5,0.0,0.0,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,40.0,10.1,0.0,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,40.8,19.4,0.0,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,39.8,16.3,0.0,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,35.5,3.1,0.0,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Kudus,JawaTengah,Sedang,51.5,22.5,0.4,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Kudus,JawaTengah,Sedang,51.5,32.6,0.4,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Kudus,JawaTengah,Sedang,46.2,57.7,0.9,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Kudus,JawaTengah,Sedang,46.0,76.2,0.9,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Kudus,JawaTengah,Sedang,45.2,75.7,0.0,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Kudus,JawaTengah,Sedang,45.5,71.8,0.0,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Kudus,JawaTengah,Sedang,48.2,50.6,0.0,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,41.8,10.6,0.0,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,44.8,5.7,0.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,52.0,5.7,0.0,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,43.5,2.6,0.0,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,29.0,0.0,0.0,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,29.0,0.0,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,23.2,0.0,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,21.8,0.0,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,29.8,0.0,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,34.2,0.0,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,37.0,4.4,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,29.2,0.0,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,26.2,0.0,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,23.2,0.0,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,26.2,0.0,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,22.2,0.0,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,19.2,0.0,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,17.2,0.0,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Kudus,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Lumajang,JawaTimur,Ringan/tidak ada,32.5,0.0,0.0,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Lumajang,JawaTimur,Ringan/tidak ada,31.0,0.0,0.0,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Lumajang,JawaTimur,Ringan/tidak ada,20.8,0.0,0.0,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Lumajang,JawaTimur,Ringan/tidak ada,28.2,0.0,0.0,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Lumajang,JawaTimur,Ringan/tidak ada,35.2,0.4,0.0,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Lumajang,JawaTimur,Ringan/tidak ada,31.0,0.0,0.0,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Lumajang,JawaTimur,Ringan/tidak ada,34.8,0.0,0.0,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Lumajang,JawaTimur,Ringan/tidak ada,35.5,0.4,0.0,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Lumajang,JawaTimur,Ringan/tidak ada,37.0,1.3,0.0,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Lumajang,JawaTimur,Ringan/tidak ada,41.2,4.8,0.0,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Lumajang,JawaTimur,Ringan/tidak ada,41.2,3.1,0.0,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Lumajang,JawaTimur,Ringan/tidak ada,44.0,2.2,0.0,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Lumajang,JawaTimur,Ringan/tidak ada,48.0,4.0,0.0,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Lumajang,JawaTimur,Sedang,50.5,21.6,0.4,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Lumajang,JawaTimur,Sedang,51.8,25.1,0.9,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Lumajang,JawaTimur,Sedang,48.0,30.4,0.4,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Lumajang,JawaTimur,Sedang,49.2,34.3,0.4,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Lumajang,JawaTimur,Sedang,54.8,32.6,1.3,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Lumajang,JawaTimur,Sedang,49.5,44.5,1.8,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Lumajang,JawaTimur,Sedang,46.8,33.5,0.9,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Lumajang,JawaTimur,Sedang,50.5,20.7,0.9,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Lumajang,JawaTimur,Ringan/tidak ada,44.5,14.1,0.0,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Lumajang,JawaTimur,Sedang,44.2,21.1,0.0,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Lumajang,JawaTimur,Ringan/tidak ada,41.8,16.3,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Lumajang,JawaTimur,Sedang,46.2,30.4,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Lumajang,JawaTimur,Sedang,48.2,26.0,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Lumajang,JawaTimur,Sedang,46.0,22.0,0.4,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Lumajang,JawaTimur,Sedang,45.2,40.5,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Lumajang,JawaTimur,Sedang,47.8,55.9,0.4,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Lumajang,JawaTimur,Sedang,44.2,46.7,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Lumajang,JawaTimur,Ringan/tidak ada,45.2,17.6,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Lumajang,JawaTimur,Sedang,49.0,20.7,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Lumajang,JawaTimur,Ringan/tidak ada,42.0,9.2,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Lumajang,JawaTimur,Ringan/tidak ada,39.2,2.2,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Lumajang,JawaTimur,Ringan/tidak ada,43.2,5.3,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Lumajang,JawaTimur,Ringan/tidak ada,43.0,6.2,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Lumajang,JawaTimur,Ringan/tidak ada,41.8,5.7,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Lumajang,JawaTimur,Ringan/tidak ada,38.5,1.8,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Lumajang,JawaTimur,Ringan/tidak ada,31.8,0.0,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Lumajang,JawaTimur,Ringan/tidak ada,36.8,1.8,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Lumajang,JawaTimur,Ringan/tidak ada,36.0,2.6,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,42.2,9.7,0.0,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,45.5,4.8,0.0,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,30.5,0.0,0.0,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,19.5,0.0,0.0,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,17.2,0.0,0.0,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,17.2,0.0,0.0,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,26.2,0.0,0.0,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,37.0,0.4,0.0,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,35.8,0.4,0.0,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,42.0,2.2,0.0,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Lamongan,JawaTimur,Sedang,52.5,21.6,0.0,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Lamongan,JawaTimur,Sedang,49.2,35.2,0.4,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Lamongan,JawaTimur,Sedang,52.0,51.5,1.8,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Lamongan,JawaTimur,Sedang,49.5,85.0,1.3,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Lamongan,JawaTimur,Sedang,54.8,107.0,8.4,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Lamongan,JawaTimur,Sedang,49.2,125.5,4.4,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Lamongan,JawaTimur,Sedang,52.2,117.6,2.6,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Lamongan,JawaTimur,Sedang,49.5,99.1,0.0,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Lamongan,JawaTimur,Sedang,44.8,52.8,0.0,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Lamongan,JawaTimur,Sedang,43.2,33.5,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,38.8,5.3,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,48.5,13.7,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,51.0,19.4,0.0,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Lamongan,JawaTimur,Sedang,53.2,20.3,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,51.0,12.3,0.4,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,49.2,9.2,0.4,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,42.2,3.5,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,50.0,5.3,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,32.0,0.0,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,28.2,0.0,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,25.5,0.0,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,27.5,0.0,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,22.0,0.0,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,46.0,7.5,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,44.5,6.2,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,49.0,11.9,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Lamongan,JawaTimur,Ringan/tidak ada,45.5,7.9,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,38.0,0.4,0.0,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,27.0,0.0,0.0,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,34.5,0.0,0.0,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,49.0,6.2,0.4,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,53.5,14.5,0.4,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,49.8,15.4,0.9,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,51.8,12.8,0.4,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,46.0,8.8,0.4,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,44.0,10.6,0.0,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,42.2,5.7,0.0,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,35.2,0.4,0.0,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,27.0,0.0,0.0,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,27.2,0.0,0.0,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,32.0,0.0,0.0,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,47.8,11.4,0.9,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Sidoarjo,JawaTimur,Sedang,52.0,40.1,4.8,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Sidoarjo,JawaTimur,Sedang,51.0,59.0,5.3,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Sidoarjo,JawaTimur,Sedang,54.2,46.7,4.4,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Sidoarjo,JawaTimur,Sedang,50.0,27.3,4.4,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Sidoarjo,JawaTimur,Sedang,50.5,26.0,4.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Sidoarjo,JawaTimur,Sedang,52.5,37.4,7.0,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Sidoarjo,JawaTimur,Sedang,52.2,32.6,3.5,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Sidoarjo,JawaTimur,Sedang,52.5,26.4,2.2,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Sidoarjo,JawaTimur,Sedang,46.0,23.8,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Sidoarjo,JawaTimur,Sedang,46.0,23.8,0.4,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Sidoarjo,JawaTimur,Sedang,48.0,25.5,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,57.0,19.8,0.0,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,52.2,13.7,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,53.5,11.4,0.0,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,45.5,17.2,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,48.0,15.4,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,39.5,2.2,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,36.0,2.6,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,38.2,0.4,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,37.0,0.9,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,40.8,0.9,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,35.2,0.4,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,38.0,1.8,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,38.0,3.1,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,38.0,1.8,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Sidoarjo,JawaTimur,Ringan/tidak ada,34.8,0.0,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,20.8,0.0,0.0,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,16.8,0.0,0.0,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,36.0,2.2,0.0,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,39.8,2.2,0.0,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,43.0,10.6,0.0,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,41.0,18.5,0.0,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Demak,JawaTengah,Sedang,38.5,23.8,0.0,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,36.5,7.0,0.0,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,38.0,3.1,0.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Demak,JawaTengah,Sedang,49.8,20.3,2.2,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Demak,JawaTengah,Sedang,45.8,26.9,2.2,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Demak,JawaTengah,Sedang,40.5,21.1,0.0,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Demak,JawaTengah,Sedang,38.8,41.4,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Demak,JawaTengah,Sedang,37.2,26.4,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,33.2,0.0,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,35.2,4.8,0.0,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,35.2,1.8,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,26.0,0.0,0.0,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,23.5,0.0,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,16.2,0.0,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,20.2,0.0,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,21.8,0.0,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,19.2,0.0,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,16.0,0.0,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,18.0,0.0,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,23.0,0.0,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,19.2,0.0,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Demak,JawaTengah,Ringan/tidak ada,19.8,0.0,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,42.5,4.8,0.0,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,50.5,8.4,0.0,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,45.8,11.4,0.0,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,42.5,7.9,0.0,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,38.5,2.2,0.0,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,29.0,0.0,0.0,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,39.8,0.4,0.0,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,29.5,0.0,0.0,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,39.5,2.6,0.0,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,41.0,5.3,0.0,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,42.0,3.1,0.0,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,35.5,0.9,0.0,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,33.5,0.0,0.0,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,36.8,1.8,0.0,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,48.0,11.4,0.0,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,41.0,12.3,0.0,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,40.8,4.8,0.0,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,40.0,4.4,0.0,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,44.2,1.3,0.0,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,41.2,0.9,0.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,46.8,4.0,0.0,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,43.2,5.3,0.0,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,45.8,11.0,0.4,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,47.2,15.0,1.8,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Malang,JawaTimur,Sedang,53.5,28.6,2.2,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Malang,JawaTimur,Sedang,51.0,44.9,2.6,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Malang,JawaTimur,Sedang,49.2,55.9,0.4,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Malang,JawaTimur,Sedang,45.8,66.0,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Malang,JawaTimur,Sedang,47.2,59.4,1.3,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Malang,JawaTimur,Sedang,41.0,21.6,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Malang,JawaTimur,Sedang,43.0,22.9,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,42.2,4.4,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,39.8,7.9,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,44.0,4.0,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,43.0,4.8,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,46.8,5.3,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,49.2,3.5,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,38.2,1.8,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,42.5,7.0,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,43.2,11.0,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Malang,JawaTimur,Ringan/tidak ada,42.5,14.1,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,35.8,1.3,0.0,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,34.2,0.0,0.0,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,27.2,0.0,0.0,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,34.8,0.0,0.0,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,18.8,0.0,0.0,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,15.5,0.0,0.0,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,19.5,0.0,0.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,23.0,0.0,0.0,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,,0.0,0.0,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,35.2,0.4,0.0,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,44.2,8.8,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,42.0,2.2,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,50.5,3.5,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,43.2,5.7,0.0,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,51.5,18.5,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Tuban,JawaTimur,Sedang,50.5,20.7,1.8,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Tuban,JawaTimur,Sedang,50.5,54.6,3.5,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Tuban,JawaTimur,Sedang,51.8,66.5,1.8,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Tuban,JawaTimur,Sedang,50.5,64.3,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Tuban,JawaTimur,Sedang,49.5,85.9,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Tuban,JawaTimur,Sedang,52.5,64.7,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Tuban,JawaTimur,Sedang,52.0,63.8,1.3,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Tuban,JawaTimur,Sedang,47.2,43.2,2.6,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Tuban,JawaTimur,Sedang,48.5,66.0,1.3,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Tuban,JawaTimur,Sedang,52.2,96.4,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Tuban,JawaTimur,Sedang,48.5,74.9,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Tuban,JawaTimur,Sedang,42.0,26.9,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Tuban,JawaTimur,Ringan/tidak ada,36.5,0.9,0.0,0.0
+14:02,2026-03-30T14:02:22+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:08,2026-03-30T14:08:22+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,39.5,0.4,0.0,0.0
+14:14,2026-03-30T14:14:22+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,20.2,0.0,0.0,0.0
+14:20,2026-03-30T14:20:21+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:26,2026-03-30T14:26:22+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:32,2026-03-30T14:32:22+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:38,2026-03-30T14:38:22+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,19.5,0.0,0.0,0.0
+14:44,2026-03-30T14:44:21+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,19.2,0.0,0.0,0.0
+14:50,2026-03-30T14:50:22+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+14:56,2026-03-30T14:56:22+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:02,2026-03-30T15:02:22+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:08,2026-03-30T15:08:22+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:14,2026-03-30T15:14:22+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:20,2026-03-30T15:20:23+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:26,2026-03-30T15:26:22+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:32,2026-03-30T15:32:23+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:38,2026-03-30T15:38:23+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:44,2026-03-30T15:44:22+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:50,2026-03-30T15:50:23+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+15:56,2026-03-30T15:56:22+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+16:02,2026-03-30T16:02:23+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+16:08,2026-03-30T16:08:22+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+16:14,2026-03-30T16:14:23+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+16:20,2026-03-30T16:20:23+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+16:26,2026-03-30T16:26:23+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+16:32,2026-03-30T16:32:22+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+16:38,2026-03-30T16:38:23+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+16:44,2026-03-30T16:44:23+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+16:50,2026-03-30T16:50:23+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+16:56,2026-03-30T16:56:22+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,17.5,0.0,0.0,0.0
+17:02,2026-03-30T17:02:23+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,27.5,0.0,0.0,0.0
+17:08,2026-03-30T17:08:23+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,38.2,1.8,0.0,0.0
+17:14,2026-03-30T17:14:23+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,28.2,0.0,0.0,0.0
+17:20,2026-03-30T17:20:23+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+17:26,2026-03-30T17:26:23+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,,0.0,0.0,0.0
+17:32,2026-03-30T17:32:24+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,34.2,0.0,0.0,0.0
+17:38,2026-03-30T17:38:23+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,38.8,4.0,0.0,0.0
+17:44,2026-03-30T17:44:23+07:00,Kab. Rembang,JawaTengah,Sedang,44.8,21.6,0.0,0.0
+17:50,2026-03-30T17:50:22+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,46.0,2.6,0.0,0.0
+17:56,2026-03-30T17:56:23+07:00,Kab. Rembang,JawaTengah,Ringan/tidak ada,42.5,19.8,0.0,0.0
+18:02,2026-03-30T18:02:23+07:00,Kab. Rembang,JawaTengah,Sedang,47.2,39.2,0.0,0.0
